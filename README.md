@@ -1,2 +1,2 @@
-# -theinushanvel.github.io
+# theinushanvel.github.io
 Personal Engineering Portfolio
